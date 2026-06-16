@@ -1,16 +1,34 @@
-# React + Vite
+# 🎮 React Tic-Tac-Toe ❌⭕
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-Currently, two official plugins are available:
+A sleek, interactive **Tic-Tac-Toe** game built using **React.js** and **Vite**. This project serves as a practical demonstration of React state management (`useState`), reusable components, and event handling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Two-Player Mode:** Play against a friend locally (X vs O).
+- **Dynamic Turn Indicator:** Always know exactly whose turn it is.
+- **Smart Win Detection:** Automatically detects and announces the winner using algorithmic win-checking.
+- **Draw Detection:** Recognizes when the board is full with no winner.
+- **Instant Restart:** Clear the board and start a brand new game with a single click.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Live Demo
+
+Play the game live directly in your browser:
+
+👉 **[Play Tic-Tac-Toe Here] https://kevinptom.github.io/tic-tac-toe/
+---
+
+## 🛠️ Local Installation
+
+Want to run this project on your own machine? Follow these simple steps:
+
+1. **Clone the repository:**
+  ```bash
+   git clone  https://github.com/kevinptom/tic-tac-toe.git
